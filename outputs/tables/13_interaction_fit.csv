@@ -1,0 +1,5 @@
+model,formula,log_lik,aic,bic,n_params
+main effects only,active_drivers ~ rain_mm_c + dist_to_nearest_charger_km_c + demand_weight_c + peak_hour + weekend,-82953.6831668141,165919.3663336282,165968.37619561324,6
+rain x dist_to_nearest_charger_km,active_drivers ~ rain_mm_c + dist_to_nearest_charger_km_c + demand_weight_c + peak_hour + weekend + rain_mm_c:dist_to_nearest_charger_km_c,-82864.32072841645,165742.6414568329,165799.81962914878,7
+rain x peak_hour,active_drivers ~ rain_mm_c + dist_to_nearest_charger_km_c + demand_weight_c + peak_hour + weekend + rain_mm_c:peak_hour,-82951.8730184671,165917.7460369342,165974.92420925008,7
+both interactions,active_drivers ~ rain_mm_c + dist_to_nearest_charger_km_c + demand_weight_c + peak_hour + weekend + rain_mm_c:dist_to_nearest_charger_km_c + rain_mm_c:peak_hour,-82862.59542796553,165741.19085593105,165806.5373385778,8

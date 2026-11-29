@@ -1,0 +1,13 @@
+station_id,zone,lat,lon,n_fast_chargers
+CS01,Nakawa,0.329,32.615,2
+CS02,Nakawa,0.335,32.625,5
+CS03,Makindye,0.268,32.585,4
+CS04,Makindye,0.275,32.595,3
+CS05,Rubaga,0.302,32.545,3
+CS06,Kawempe,0.368,32.565,5
+CS07,Kololo_Bugolobi,0.325,32.605,2
+CS08,Ntinda,0.356,32.608,4
+CS09,Ntinda,0.36,32.615,2
+CS10,Industrial_Area,0.305,32.605,2
+CS11,Rubaga,0.296,32.552,4
+CS12,Industrial_Area,0.315,32.595,5

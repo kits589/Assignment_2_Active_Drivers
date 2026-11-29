@@ -1,0 +1,2 @@
+pearson_chi2,df_resid,pearson_dispersion,deviance_dispersion,p_value_vs_chi2,verdict
+31180.71107359121,26058.0,1.1965888047275772,1.1200203901279007,5.15089137057207e-99,mildly overdispersed

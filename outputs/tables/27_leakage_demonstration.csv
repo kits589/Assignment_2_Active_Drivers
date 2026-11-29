@@ -1,0 +1,4 @@
+split,kind,n_folds,rmse,mae,mape,rmse_fold_sd,n_failed_folds,model
+random rows (leaky),poisson,5,5.94888561763977,4.643468192224018,16.679441050572475,0.06774442234975507,0,"Poisson, main effects"
+rolling origin (week ahead),poisson,18,5.935089554823669,4.620849681781077,16.71896481708254,0.14558732640450278,0,"Poisson, main effects"
+leave-one-zone-out,poisson,8,9.084833111482489,6.2586922804282485,19.652185264914213,5.516930468909137,0,"Poisson, main effects"

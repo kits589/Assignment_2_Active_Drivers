@@ -1,0 +1,2 @@
+rhs_with_zone_fe,n_cols_without_zone_level_vars,rank_without_zone_level_vars,n_cols_with_zone_level_vars,rank_with_zone_level_vars,added_columns,added_rank,perfectly_collinear
+C(zone) + rain_mm + peak_hour + weekend,11,11,13,11,2,0,True

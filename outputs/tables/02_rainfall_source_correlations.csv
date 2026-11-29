@@ -1,0 +1,4 @@
+,ops_hourly_daily_total,hourly_rainfall_daily_total,shifts_rain_mm_day
+ops_hourly_daily_total,1.0,0.11430332761908799,0.24194527703941587
+hourly_rainfall_daily_total,0.11430332761908799,1.0,0.11108785352564277
+shifts_rain_mm_day,0.24194527703941587,0.11108785352564277,1.0

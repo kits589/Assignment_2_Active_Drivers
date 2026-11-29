@@ -1,0 +1,6 @@
+grouping,n_groups,obs_per_group_min,obs_per_group_median,obs_per_group_max
+zone,8,3258,3258.0,3258
+date,181,144,144.0,144
+hour of day,18,1448,1448.0,1448
+zone-day,1448,18,18.0,18
+zone-week,216,18,126.0,126

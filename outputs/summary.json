@@ -1,0 +1,28 @@
+{
+  "project": "Modelling Active Driver Supply (zone-hour)",
+  "unit": "zone-hour",
+  "n_obs": 26064,
+  "n_zones": 8,
+  "outcome_min": 1,
+  "n_zeros": 0,
+  "marginal_var_mean_ratio": 7.661289413998765,
+  "conditional_pearson_dispersion": 1.1965888047275772,
+  "nb_alpha": 0.0016506644327989658,
+  "lr_chi2_poisson_vs_nb": 42.07799978024559,
+  "best_rain_encoding": "B-spline intensity (fixed knots)",
+  "icc": 0.033084612723599784,
+  "chosen": {
+    "kind": "poisson",
+    "distribution": "Poisson GLM",
+    "rain_encoding": "B-spline intensity (fixed knots)",
+    "rain_term": "bs(rain_mm, knots=(2.5, 7.5, 15.0))",
+    "interactions": "main effects only",
+    "final_formula": "active_drivers ~ bs(rain_mm, knots=(2.5, 7.5, 15.0)) + dist_to_nearest_charger_km_c + demand_weight_c + peak_hour + weekend"
+  },
+  "oos_best": {
+    "split": "rolling origin (week ahead)",
+    "model": "chosen final spec",
+    "rmse": 5.671258282410333,
+    "mae": 4.294813271456383
+  }
+}

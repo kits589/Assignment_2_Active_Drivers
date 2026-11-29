@@ -1,0 +1,2 @@
+n_obs,observed_min,observed_zeros,observed_ones,poisson_expected_zeros,poisson_max_p_zero,zero_truncation_appropriate,zero_inflation_warranted
+26064,1.0,0,3,10.763284072890547,0.6279819797045878,True,False

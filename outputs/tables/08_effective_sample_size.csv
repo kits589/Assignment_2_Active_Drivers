@@ -1,0 +1,6 @@
+variable,n_rows,n_distinct_values,varies_within_zone,max_within_zone_sd,effective_n
+rain_mm,26064,815,True,8.169431723121699,26064
+dist_to_nearest_charger_km,26064,8,False,0.0,8
+demand_weight,26064,6,False,0.0,8
+peak_hour,26064,2,True,0.44790320823880886,26064
+weekend,26064,2,True,0.4524993420871445,26064

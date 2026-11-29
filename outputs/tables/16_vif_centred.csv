@@ -1,0 +1,8 @@
+term,VIF,concern
+demand_weight_c,2.811755143344398,low (<5)
+dist_to_nearest_charger_km_c,2.811755143344397,low (<5)
+rain_mm_c:peak_hour,1.8093337910396265,low (<5)
+rain_mm_c,1.806055724762713,low (<5)
+peak_hour,1.0134029141955139,low (<5)
+weekend,1.000103083062625,low (<5)
+rain_mm_c:dist_to_nearest_charger_km_c,1.0000000000000002,low (<5)

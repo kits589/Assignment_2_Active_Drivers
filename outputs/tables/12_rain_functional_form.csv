@@ -1,0 +1,10 @@
+encoding,formula,log_lik,aic,bic,n_params,dispersion,delta_aic_vs_best
+B-spline intensity (fixed knots),"active_drivers ~ bs(rain_mm, knots=(2.5, 7.5, 15.0)) + dist_to_nearest_charger_km + demand_weight + peak_hour + weekend",-81893.15696269713,163808.31392539426,163898.16533903353,11,1.0340002909214578,0.0
+quadratic intensity,active_drivers ~ rain_mm + I(rain_mm ** 2) + dist_to_nearest_charger_km + demand_weight + peak_hour + weekend,-82182.10470731815,164378.2094146363,164435.3875869522,7,1.0548337108098083,569.8954892420443
+occurrence + intensity,active_drivers ~ rain_any + rain_mm + dist_to_nearest_charger_km + demand_weight + peak_hour + weekend,-82936.82636712957,165887.65273425914,165944.83090657502,7,1.1850188359410763,2079.338808864879
+linear intensity,active_drivers ~ rain_mm + dist_to_nearest_charger_km + demand_weight + peak_hour + weekend,-82953.68316681407,165919.36633362813,165968.37619561318,6,1.1965888047275772,2111.052408233867
+square-root intensity,active_drivers ~ rain_sqrt + dist_to_nearest_charger_km + demand_weight + peak_hour + weekend,-84276.8488932114,168565.6977864228,168614.70764840784,6,1.2048013803162858,4757.383861028531
+intensity bands,active_drivers ~ C(rain_band) + dist_to_nearest_charger_km + demand_weight + peak_hour + weekend,-85271.95139896273,170559.90279792546,170625.2492805722,8,1.2782421028778097,6751.588872531196
+log1p intensity,active_drivers ~ rain_log + dist_to_nearest_charger_km + demand_weight + peak_hour + weekend,-85473.42809007071,170958.85618014142,171007.86604212646,6,1.2856323370882288,7150.5422547471535
+shipped is_rainy flag,active_drivers ~ is_rainy + dist_to_nearest_charger_km + demand_weight + peak_hour + weekend,-91267.16494182922,182546.32988365844,182595.3397456435,6,1.6436586038166494,18738.01595826418
+binary occurrence,active_drivers ~ rain_any + dist_to_nearest_charger_km + demand_weight + peak_hour + weekend,-92144.03228366403,184300.06456732805,184349.0744293131,6,1.6956404565514809,20491.750641933788
