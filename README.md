@@ -1,3 +1,10 @@
+
+| Student Name | Registration Numnber | Access Number| Role and Task |
+| ---| --- | --- | --- |
+| Mujawu Robert |  S25M19/052 | B36078 | Part 2, Deriverable 1, Part 4, Derivarable 4 |
+| Ariho Justus | S25M19/043 | B35874 | Part 3, Deriverable 2, Part 5, Part 6, Deriverable 3 |
+
+
 # Modelling Active Driver Supply
 
 Count-regression analysis of how rainfall intensity, charging-station
